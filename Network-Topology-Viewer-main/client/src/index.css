@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Animated packet flow along edges */
+@keyframes packetFlow {
+    from {
+        stroke-dashoffset: 0;
+    }
+    to {
+        stroke-dashoffset: -16;
+    }
+}
+
+.animate-packet-flow {
+    animation: packetFlow 1s linear infinite;
+}
